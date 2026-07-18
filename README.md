@@ -1,14 +1,172 @@
-# 💫 About Me:
-Hi there, I'm Md Chowdhury 👋<br>Welcome to my GitHub profile! I'm a passionate Software Development Engineer in Test (SDET) with over 10 years of experience in building and maintaining robust test automation frameworks across various industries, including finance, insurance, and entertainment. My expertise spans across manual and automated testing, focusing on delivering high-quality software through efficient test processes and automation strategies.<br><br>🔧 Technologies & Tools:<br>Test Automation: Selenium WebDriver, TestNG, Cucumber, RestAssured, Karate API, JUnit<br>Programming Languages: Java, Python, JavaScript<br>API Testing: RESTful and SOAP services using tools like Postman and SoapUI<br>Continuous Integration/Continuous Deployment (CI/CD): Jenkins, GitLab CI, Azure DevOps<br>Version Control: Git, GitHub, Bitbucket<br>Data Management & ETL Testing: Using tools like Apache POI, SQL, AWS Databricks<br>💼 Industry Experience:<br>I've contributed to the success of projects at renowned organizations like Disney, Citi Bank, Wells Fargo, AAMC and Geico, where I played a crucial role in ensuring the quality and reliability of complex software systems. My experience includes working with data migration testing, integrating test suites into CI/CD pipelines, and developing reusable automation frameworks that enhance test efficiency and coverage.<br><br>🚀 What I'm Working On:<br>I'm currently enhancing my skills in cloud-based testing and exploring advanced data validation techniques in complex ETL workflows. I'm also working on open-source projects that focus on improving test automation best practices and frameworks.<br><br>🌱 I'm Learning:<br>Advanced API automation techniques using Karate and RestAssured<br>Cloud-native testing strategies for microservices architecture<br>Exploring AI and machine learning applications in testing<br>📫 How to Reach Me:<br>LinkedIn: www.linkedin.com/in/md-z-chowdhury<br>Email: md.z.haque.chowdhury@gmail.com<br>Feel free to explore my repositories and projects. I’m always open to collaborations and discussions on test automation, quality assurance, and software development!<br><br>
+# Hi 👋 I'm Md Chowdhury
 
+# Data Analyst Portfolio
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=1hirachy&theme=dracula&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=1hirachy&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+Welcome!
+
+This repository showcases my journey from **Senior Software Development Engineer in Test (SDET)** to **Data Analyst**, demonstrating expertise in SQL, Python, Power BI, ETL, cloud analytics, and business intelligence.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=1hirachy&icon=4&color=0)](https://visitcount.itsvg.in)
+
+# About Me
+
+I have over **10 years of experience** designing enterprise software solutions across Finance, Insurance, Healthcare, Education, and Entertainment industries.
+
+While my background is in software quality engineering, I have transitioned into **Data Analytics**, where I leverage my expertise in SQL, Python, ETL, and cloud platforms to analyze data, build dashboards, and deliver actionable business insights.
+
+---
+
+# Technical Skills
+
+## Analytics
+
+- SQL
+- Python
+- Power BI
+- Excel
+- Statistics
+- Data Cleaning
+- Data Visualization
+- Business Intelligence
+
+---
+
+## Data Engineering
+
+- Databricks
+- Spark
+- AWS
+- ETL
+- Snowflake
+- Redshift
+
+---
+
+## Databases
+
+- SQL Server
+- PostgreSQL
+- Oracle
+- MySQL
+---
 
 
+## 📂 Data Analytics Projects
+
+| Project | Tools | Description |
+|---------|-------|-------------|
+| 🍔 **FoodHub Analysis** | Python, Pandas, Matplotlib, Seaborn | Exploratory Data Analysis (EDA), customer behavior analysis, order trends, and data visualization dashboard |
+| 🚗 **New Wheels Vehicle Analytics** | SQL, PostgreSQL | Customer insights, vehicle preference analysis, sales trend analysis, KPI reporting, and business recommendations |
+| 📊 **Power BI Business Dashboard** | Power BI, DAX, Data Modeling | Interactive dashboards, data transformation, KPI tracking, and business intelligence reporting |
+| 📉 **Customer Churn Analysis** | Python, Pandas, Scikit-learn | Customer retention analysis, churn pattern identification, feature analysis, and predictive insights |
+| 💰 **Retail Sales Analytics** | SQL, Python, Pandas | Sales performance analysis, revenue trends, customer segmentation, and actionable business insights |
+
+---
+
+# Portfolio Highlights
+
+## SQL
+
+- Window Functions
+- CTEs
+- Stored Procedures
+- Ranking
+- Query Optimization
+
+---
+
+## Python
+
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+---
+
+## Power BI
+
+- Data Modeling
+- DAX
+- Power Query
+- KPI Dashboard
+- Interactive Reports
+
+---
+
+## Business Intelligence
+
+- Executive Dashboards
+- Customer Analytics
+- Sales Analytics
+- Forecasting
+
+---
+
+# Certifications
+
+- Google Data Analytics (In Progress)
+- Microsoft Power BI (In Progress)
+- AWS
+- Databricks
+
+---
+# 📫 How to Reach Me:
+LinkedIn: www.linkedin.com/in/md-z-chowdhury
+
+Email: md.z.haque.chowdhury@gmail.com
+
+---
+
+# 💻 Tech Stack
+
+### 📊 Data Analytics & Visualization
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### 🗄️ Databases & Data Warehousing
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white)
+
+### ☁️ Cloud & Big Data Technologies
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![AWS Athena](https://img.shields.io/badge/AWS%20Athena-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS Glue](https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+### 🧮 Data Engineering & ETL
+![ETL](https://img.shields.io/badge/ETL%20Pipelines-4285F4?style=for-the-badge)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD8?style=for-the-badge)
+![Data Modeling](https://img.shields.io/badge/Data%20Modeling-4CAF50?style=for-the-badge)
+![Data Quality](https://img.shields.io/badge/Data%20Quality-FF6F00?style=for-the-badge)
+
+### 🧪 Automation & Software Engineering Background
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge)
+![Karate](https://img.shields.io/badge/Karate%20API-000000?style=for-the-badge)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+### 🔧 DevOps & Collaboration
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
